@@ -1,8 +1,12 @@
 {
-  "name": "@local/dsh-conversation-dock",
+  "name": "dsh-conversation-dock",
   "version": "1.0.0",
-  "private": true,
   "description": "A persistent conversation dock for DSH: continue the last conversation and see other running conversations.",
+  "author": "lidan-bot",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lidan-bot/dsh-conversation-dock.git"
+  },
   "type": "module",
   "exports": {
     ".": "./index.js",

@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-conversation-dock',
+  id: 'dsh-conversation-dock',
   factory(require) {
     const React = require('react')
     const { useEffect, useId, useMemo, useRef, useState } = React
