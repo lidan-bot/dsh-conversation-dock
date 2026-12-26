@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation dock",
+    "description": "Pins a conversation dock below New session: Continue conversation (or Previous conversation while inside a chat) and a compact list of other running conversations that open in one click; a compact dock capsule remains in the top bar when the sidebar is collapsed. Its look follows the current skin and it changes no theme. Disabling it removes the dock without affecting other plugins or skins."
+  }
+}

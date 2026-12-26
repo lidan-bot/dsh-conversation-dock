@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Conversation dock">
+  <defs>
+    <linearGradient id="paperDockCard" x1="6" y1="5" x2="30" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D77347"/>
+      <stop offset="0.58" stop-color="#B9522C"/>
+      <stop offset="1" stop-color="#954021"/>
+    </linearGradient>
+    <linearGradient id="paperDockArrow" x1="10" y1="10" x2="24" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF9F0"/>
+      <stop offset="1" stop-color="#FFE7D1"/>
+    </linearGradient>
+  </defs>
+  <path d="M8.2 6.2h19.6a3.1 3.1 0 0 1 3.1 3.1v15.6c0 2-2.2 3.1-3.8 2L23.4 24.7H8.2a3.1 3.1 0 0 1-3.1-3.1V9.3a3.1 3.1 0 0 1 3.1-3.1Z" fill="url(#paperDockCard)"/>
+  <path d="M9.2 8.1h17.5a1.9 1.9 0 0 1 1.9 1.9v10.1" fill="none" stroke="#F1B793" stroke-opacity=".52" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M21.9 17.6c-.9-2.7-3.4-4.6-6.4-4.6-3.7 0-6.7 3-6.7 6.6 0 3.7 3 6.6 6.7 6.6 2.7 0 5-1.6 6.1-3.9" fill="none" stroke="url(#paperDockArrow)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="m8.9 14.3 3 3.1-3.3 2.8" fill="none" stroke="url(#paperDockArrow)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="27" cy="7.1" r="3.4" fill="#F9E6D2"/>
+  <circle cx="27" cy="7.1" r="1.65" fill="#C0542D"/>
+</svg>
